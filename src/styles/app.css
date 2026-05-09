@@ -1,0 +1,118 @@
+:root {
+  color-scheme: dark;
+  font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: radial-gradient(circle at 30% 20%, #4f0f25, #120507 55%, #050203);
+  color: #ffd6de;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.app-shell {
+  width: min(100%, 430px);
+  margin: 0 auto;
+  min-height: 100vh;
+  padding: 12px 12px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.top-bar h1 {
+  margin: 8px 0 2px;
+  font-size: 1.1rem;
+  text-align: center;
+}
+
+.stat-panel,
+.dialogue-box,
+.gift-panel,
+.diary-panel,
+.collection-panel,
+.open-box-intro {
+  background: linear-gradient(145deg, rgba(122, 15, 52, 0.5), rgba(22, 8, 13, 0.85));
+  border: 1px solid #8f2c4d;
+  border-radius: 14px;
+  padding: 10px 12px;
+}
+
+.main-scene {
+  text-align: center;
+  padding: 8px 0;
+}
+
+.jewel-box {
+  width: 120px;
+  height: 120px;
+  margin: 0 auto 8px;
+  border-radius: 26px;
+  border: 2px solid #9f3b5b;
+  display: grid;
+  place-items: center;
+  background: radial-gradient(circle at 30% 30%, #8b1d44, #2a0a13);
+}
+
+.heart-gem {
+  width: 36px;
+  height: 36px;
+  background: #d9436f;
+  transform: rotate(45deg);
+  position: relative;
+}
+
+.heart-gem::before,
+.heart-gem::after {
+  content: "";
+  position: absolute;
+  width: 36px;
+  height: 36px;
+  background: #d9436f;
+  border-radius: 50%;
+}
+
+.heart-gem::before {
+  left: -18px;
+}
+
+.heart-gem::after {
+  top: -18px;
+}
+
+.subtitle {
+  margin: 0;
+  opacity: 0.85;
+  font-size: 0.9rem;
+}
+
+.tab-bar {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 6px;
+}
+
+.tab,
+.gift-panel button {
+  border: 1px solid #a33a60;
+  background: #2b0b15;
+  color: #ffdce4;
+  border-radius: 10px;
+  padding: 8px 6px;
+}
+
+.tab.active {
+  background: #7d1f45;
+}
+
+.panel-wrap {
+  min-height: 120px;
+}
+
